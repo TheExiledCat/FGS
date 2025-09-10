@@ -1,0 +1,7 @@
+site_name: FGS - The Fighting Game Specification
+nav:
+  - About: index.md
+  - Bindings: bindings.md
+theme: 
+  name: material
+  
